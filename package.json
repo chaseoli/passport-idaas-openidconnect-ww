@@ -10,7 +10,7 @@
   ],
   "dependencies": {
     "base64url": "3.0.0",
-    "jws": "3.1.5",
+    "jws": "3.2.3",
     "oauth": "0.9.13",
     "passport-strategy": "1.0.0"
   },
